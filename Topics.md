@@ -3,6 +3,9 @@
    * Layering, mixing and internal waves
 * How the ocean is not like your bath tub
 * Half the oxygen you breathe comes from the ocean
+   * What are phytoplankton? 
+      *bottom of the ocean food chain, algae blooms, where they can grow, nutrients (this relates to where fish make their home topic)
+   * Phytoplankton don't have to fight gravity the way a tree does, so much more biomass can go toward absorbing light
 * Young water, old water, and fifteen hundreds years under water
    * Circulation - how old water doesn’t touch surface for 1500 years
 * The ocean is made of bacteria and viruses
