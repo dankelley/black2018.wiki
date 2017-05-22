@@ -1,0 +1,1 @@
+CA: create outline/goals/audience, etc., file
