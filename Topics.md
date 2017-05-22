@@ -6,6 +6,7 @@
    * What are phytoplankton? 
      * bottom of the ocean food chain, algae blooms, where they can grow, nutrients (this relates to where fish make their home topic)
    * Phytoplankton don't have to fight gravity the way a tree does, so much more biomass can go toward absorbing light
+   * Dan's notes: "the annual-averaged, spatially-averaged O2 flux from the ocean is equal to the similar average of O2 flux from the land. Put that way, and given that the ocean has larger area than the land, this means that the ocean is wimpy."
 * Young water, old water, and fifteen hundreds years under water
    * Circulation - how old water doesn’t touch surface for 1500 years
 * The ocean is made of bacteria and viruses
