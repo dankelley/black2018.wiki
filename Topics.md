@@ -1,4 +1,4 @@
-* Gravity is not constant: a story of the Himalayas and a plumb bob
+* Gravity is not a constant: a story of the Himalayas and a plumb bob
 * The biggest waves in the world are under water
    * Layering, mixing and internal waves
 * How the ocean is not like your bath tub
