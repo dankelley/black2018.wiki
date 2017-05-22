@@ -1,4 +1,4 @@
-Description: Dan and CA dive into the world of oceans to describe how they are both more complex and interesting than what we see from the surface and more intuitive than we sometimes imagine because water is intimate to our lives. 
+**Description**: Dan and CA dive into the world of oceans to describe how they are both more complex and interesting than what we see from the surface and more intuitive than we sometimes imagine because water is intimate to our lives. 
 
 Voice: Options: joint CA/Dan voice, conversational (perhaps directly answering questions, or perhaps a conversation between Dan and CA?) Plan to try a section out and see what works for us. 
 
